@@ -1,0 +1,329 @@
+                                              Principal Component Analysis          17:12 Friday, December 4, 2026     1
+                                                   Univariate Analysis
+
+                                                The UNIVARIATE Procedure
+                                       Variable:  PetalWidth  (Petal Width (mm))
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                     7.86    Sum Observations           786
+                            Std Deviation      5.65153059    Variance             31.939798
+                            Skewness           0.13020822    Kurtosis            -1.7417888
+                            Uncorrected SS           9340    Corrected SS           3162.04
+                            Coeff Variation    71.9024248    Std Error Mean      0.56515306
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     7.860000     Std Deviation            5.65153
+                                 Median   8.000000     Variance                31.93980
+                                 Mode     2.000000     Range                   17.00000
+                                                       Interquartile Range     11.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  13.90774    Pr > |t|    <.0001
+                                    Sign           M        50    Pr >= |M|   <.0001
+                                    Signed Rank    S      2525    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        18.0
+                                                99%             17.5
+                                                95%             15.5
+                                                90%             15.0
+                                                75% Q3          13.0
+                                                50% Median       8.0
+                                                25% Q1           2.0
+                                                10%              2.0
+                                                5%               1.5
+                                                1%               1.0
+                                                0% Min           1.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                1        43        16        55
+                                                1        38        16        58
+                                                1        28        16        78
+                                                1        18        17       100
+                                                1         8        18        53
+
+
+                                                The UNIVARIATE Procedure
+                                      Variable:  PetalLength  (Petal Length (mm))
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                    28.61    Sum Observations          2861
+                            Std Deviation      14.4954852    Variance            210.119091
+                            Skewness           0.12275755    Kurtosis            -1.8344501
+                            Uncorrected SS         102655    Corrected SS          20801.79
+                            Coeff Variation    50.6657993    Std Error Mean      1.44954852
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     28.61000     Std Deviation           14.49549
+                                 Median   24.50000     Variance               210.11909
+                                 Mode     14.00000     Range                   41.00000
+                                                       Interquartile Range     28.50000
+
+     Note: The mode displayed is the smallest of 2 modes with a count of 13.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  19.73718    Pr > |t|    <.0001
+                                    Sign           M        50    Pr >= |M|   <.0001
+                                    Signed Rank    S      2525    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        51.0
+                                                99%             50.5
+                                                95%             48.0
+                                                90%             47.0
+                                                75% Q3          43.5
+                                                50% Median      24.5
+                                                25% Q1          15.0
+                                                10%             13.0
+                                                5%              13.0
+                                                1%              10.5
+                                                0% Min          10.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               10         3        48        99
+                                               11        18        49        88
+                                               12        19        49        95
+                                               12        17        50       100
+                                               13        44        51        55
+
+
+                                              Principal Component Analysis          17:12 Friday, December 4, 2026     2
+                                              corrolation between variables
+
+                                                   The CORR Procedure
+
+                                       2  Variables:  PetalWidth_z PetalLength_z
+
+
+                                                   Simple Statistics
+
+         Variable              N        Mean     Std Dev         Sum     Minimum     Maximum  Label
+
+         PetalWidth_z        100    -0.00000     1.00000  -8.216E-15    -1.21383     1.79420  Petal Width (mm)
+         PetalLength_z       100     0.00000     1.00000  -3.397E-14    -1.28385     1.54462  Petal Length (mm)
+
+
+                                       Pearson Correlation Coefficients, N = 100
+                                              Prob > |r| under H0: Rho=0
+
+                                                        PetalWidth_z  PetalLength_z
+
+                                     PetalWidth_z            1.00000        0.97932
+                                     Petal Width (mm)                        <.0001
+
+                                     PetalLength_z           0.97932        1.00000
+                                     Petal Length (mm)        <.0001
+
+                                                                                    17:12 Friday, December 4, 2026     3
+                                                            
+
+                                                 The PRINCOMP Procedure
+
+                                                 Observations       100
+                                                 Variables            2
+
+                                                   Simple Statistics          
+
+                                                   PetalWidth_z  PetalLength_z
+
+                                         Mean       -0.00000000    0.000000000
+                                         StD         1.00000000    1.000000000
+
+                                                  Correlation Matrix                      
+
+                                                               PetalWidth_z  PetalLength_z
+
+                             PetalWidth_z   Petal Width (mm)         1.0000         0.9793
+                             PetalLength_z  Petal Length (mm)        0.9793         1.0000
+
+                                     Eigenvalues of the Correlation Matrix          
+
+                                      Eigenvalue  Difference  Proportion  Cumulative
+
+                                   1  1.97932170  1.95864340      0.9897      0.9897
+                                   2  0.02067830                  0.0103      1.0000
+
+                                                      Eigenvectors                    
+
+                                                                       Prin1     Prin2
+
+                                  PetalWidth_z   Petal Width (mm)   0.707107  0.707107
+                                  PetalLength_z  Petal Length (mm)  0.707107  -.707107
+
+                                              Principal Component Analysis          17:12 Friday, December 4, 2026     4
+                                             corrolation between components
+
+                                                   The CORR Procedure
+
+                                            2  Variables:  compz_1  compz_2
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     compz_1        100    -0.00000     1.40688  7.5495E-15    -1.71734     2.21456
+                     compz_2        100    -0.00000     0.14380  -8.549E-15    -0.37910     0.38241
+
+
+                                       Pearson Correlation Coefficients, N = 100
+                                              Prob > |r| under H0: Rho=0
+
+                                                        compz_1       compz_2
+
+                                          compz_1       1.00000      -0.00000
+                                                                       1.0000
+
+                                          compz_2      -0.00000       1.00000
+                                                         1.0000
+
+                                              Principal Component Analysis          17:12 Friday, December 4, 2026     5
+                                               Plot of the normalized data
+
+                                                 The PRINCOMP Procedure
+
+                                                 Observations       100
+                                                 Variables            2
+
+                                                   Simple Statistics          
+
+                                                   PetalWidth_z  PetalLength_z
+
+                                         Mean       -0.00000000    0.000000000
+                                         StD         1.00000000    1.000000000
+
+                                                  Correlation Matrix                      
+
+                                                               PetalWidth_z  PetalLength_z
+
+                             PetalWidth_z   Petal Width (mm)         1.0000         0.9793
+                             PetalLength_z  Petal Length (mm)        0.9793         1.0000
+
+                                     Eigenvalues of the Correlation Matrix          
+
+                                      Eigenvalue  Difference  Proportion  Cumulative
+
+                                   1  1.97932170  1.95864340      0.9897      0.9897
+                                   2  0.02067830                  0.0103      1.0000
+
+                                                      Eigenvectors                    
+
+                                                                       Prin1     Prin2
+
+                                  PetalWidth_z   Petal Width (mm)   0.707107  0.707107
+                                  PetalLength_z  Petal Length (mm)  0.707107  -.707107
+
+                                              Principal Component Analysis          17:12 Friday, December 4, 2026     6
+                                             corrolation between components
+
+                                                   The CORR Procedure
+
+                                             2  Variables:  Prin1    Prin2
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     Prin1          100     0.00000     1.40688  1.8652E-14    -1.71734     2.21456
+                     Prin2          100    -0.00000     0.14380  -4.774E-15    -0.37910     0.38241
+
+
+                                       Pearson Correlation Coefficients, N = 100
+                                              Prob > |r| under H0: Rho=0
+
+                                                         Prin1         Prin2
+
+                                           Prin1       1.00000       0.00000
+                                                                      1.0000
+
+                                           Prin2       0.00000       1.00000
+                                                        1.0000
+
+                                              Principal Component Analysis          17:12 Friday, December 4, 2026     7
+                                             corrolation between components
+
+                                                   The CORR Procedure
+
+                                             2  Variables:  Prin1    Prin2
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     Prin1          100     0.00000     1.40688  1.8652E-14    -1.71734     2.21456
+                     Prin2          100    -0.00000     0.14380  -4.774E-15    -0.37910     0.38241
+
+
+                                       Pearson Correlation Coefficients, N = 100
+                                              Prob > |r| under H0: Rho=0
+
+                                                         Prin1         Prin2
+
+                                           Prin1       1.00000       0.00000
+                                                                      1.0000
+
+                                           Prin2       0.00000       1.00000
+                                                        1.0000
+
+                                              Principal Component Analysis          17:12 Friday, December 4, 2026     8
+                                             corrolation between components
+
+                                                   The CORR Procedure
+
+                                             2  Variables:  Prin1    Prin2
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     Prin1          100     0.00000     1.40688  1.8652E-14    -1.71734     2.21456
+                     Prin2          100    -0.00000     0.14380  -4.774E-15    -0.37910     0.38241
+
+
+                                       Pearson Correlation Coefficients, N = 100
+                                              Prob > |r| under H0: Rho=0
+
+                                                         Prin1         Prin2
+
+                                           Prin1       1.00000       0.00000
+                                                                      1.0000
+
+                                           Prin2       0.00000       1.00000
+                                                        1.0000

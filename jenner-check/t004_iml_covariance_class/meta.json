@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_iml_covariance_class",
+  "source_file": "SAS Program/SAS_IML_VAR_COVAR_sample.sas",
+  "source_blob_sha": "1621e86f7cea149f50357bac3121f1f22a20e2e4",
+  "source_commit": "6288eaec37498f44f60ce28c7c1ace9df2f0c468",
+  "notes": "IML covariance matrix of sashelp.class Height/Weight; script unmodified"
+}

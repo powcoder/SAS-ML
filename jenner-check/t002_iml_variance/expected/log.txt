@@ -1,0 +1,46 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /******************************************************************
+4          � First: Khasha
+5          � Last Name : Dehnad
+6          � Variance Covariance in SAS/IML
+7          � Version 1
+8          �
+9           ******************************************************************/
+10         /*
+11            X	          0	        2	    4	    10	  Total
+12         p(x)	         0.25	    0.25	0.25	0.25
+13         x*p(x)	          0	        0.5	     1	     2.5	  4
+14         (x-mean)^2        16	    4	     0	     36
+15         p(x)*(x-mean)^2	   4	    1	     0	     9       14
+16         */
+17
+18         proc iml;
+19           x={0	2 4 10};
+20           print x;
+21
+22           P={.25 .25 .25 .25};
+23           print p;
+24
+25           mu=x*t(p);
+26           print mu;
+27
+28            ctrx= x-mu;
+29            print ctrx;
+30
+31
+32
+33            Pd=diag(p);
+34            print Pd;
+35
+36            var=ctrx*Pd*t(ctrx);
+37            print var;
+38           ;
+39           quit;
+NOTE: PROC IML 
+
+
+NOTE: PROC IML elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

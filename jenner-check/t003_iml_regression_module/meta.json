@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_iml_regression_module",
+  "source_file": "SAS Program/reg/SAS_IML_reg_compelete.sas",
+  "source_blob_sha": "791541be225e91a6fc119ebd5e356d5a708819b0",
+  "source_commit": "6288eaec37498f44f60ce28c7c1ace9df2f0c468",
+  "notes": "PROC REG vs hand-written IML Regress module on inline rows; script unmodified"
+}

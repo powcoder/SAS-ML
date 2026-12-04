@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_simple_regression",
+  "source_file": "SAS Program/reg/Simple_reg.sas",
+  "source_blob_sha": "7c26f236470acabce0fc59c59aafd7e75d68da9d",
+  "source_commit": "6288eaec37498f44f60ce28c7c1ace9df2f0c468",
+  "notes": "Simple regression with influence statistics; the libname/PROC COPY of Cereal_ds replaced by 24 inline sample rows (rating, sugars)"
+}

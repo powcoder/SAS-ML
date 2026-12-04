@@ -1,0 +1,76 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3
+4
+5          /* sample rows standing in for sasdata.churn */
+6          data churn;
+7            input churn $ VMail_Plan $ CustServ_Calls Int_l_Plan $;
+8          datalines;
+49         ;
+50         run;
+NOTE: DATA WORK.CHURN
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: The data set WORK.CHURN has 40 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+51
+52         data churn2;
+53           set churn;
+54             if churn="False." then churn_ind=0;
+55             else churn_ind=1;
+56             if VMail_Plan='yes' then voiceplan_ind=1;
+57             else voiceplan_ind=0;
+58
+59            if CustServ_Calls < 2 then Service_cat=0;
+60              else if  CustServ_Calls < 4 then  Service_cat=1;
+61               else  Service_cat=2;
+62
+63           if   CustServ_Calls <2 then do;
+64               cs_temp1=0 ;
+65         	  cs_temp2=0;
+66            end;
+67            else if CustServ_Calls <4 then do;
+68               cs_temp1=1 ;
+69         	  cs_temp2=0 ;
+70            end;
+71            else do;
+72               cs_temp1=0 ;
+73         	  cs_temp2=1 ;
+74         	end;
+75             if  CustServ_Calls < 4 then Service_ind=0;
+76             else   Service_ind=1;
+77
+78             if  Int_l_Plan='no' then int_plan_ind=0;
+79             else  int_plan_ind=1;
+80
+81         run;
+NOTE: DATA WORK.CHURN2
+
+
+NOTE: There were 40 observations read from the data set WORK.CHURN.
+NOTE: The data set WORK.CHURN2 has 40 observations and 11 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+82
+83
+84
+85          Proc freq data=churn2;
+86           table  churn_ind*voiceplan_ind    ;
+87
+88         run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+89
+90
+91         proc logistic data=churn2  descending;
+92           class  voiceplan_ind(ref='0')/ param=ref ;
+93           model   churn_ind=voiceplan_ind   ;
+94         quit;
+NOTE: PROC LOGISTIC data=WORK.CHURN2
+
+95

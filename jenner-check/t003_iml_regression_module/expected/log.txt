@@ -1,0 +1,74 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data example;
+4          infile datalines;
+5            input x1 x2 x3 y;
+6          datalines;
+12         ;
+13         run;
+NOTE: DATA WORK.EXAMPLE
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: The data set WORK.EXAMPLE has 5 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+14
+15         proc reg data=example;
+16           model y= x2 x3;
+17         run;
+18
+19
+20         proc iml;
+NOTE: PROC REG data=WORK.EXAMPLE
+
+NOTE: PROC REG: processed 1 job(s) in batch
+21
+22         x = {1 1 1,
+23              1 2 4,
+24              1 3 9,
+25              1 4 16,
+26              1 5 25};
+27         y = {1, 5, 9, 23, 36};
+28         print x;
+29         print y;
+30
+31         start Regress;                              /* begin module        */
+32           xpxi = inv(x`*x); print xpxi;              /* inverse of X'X      */
+33           beta = xpxi * (x`*y); print beta;          /* parameter estimate  */
+34           yhat = x*beta;  print yhat;                /* predicted values    */
+35           resid = y-yhat; print resid;               /* residuals           */
+36
+37           sse = ssq(resid); print sse;               /* SSE                 */
+38           n = nrow(x);                               /* sample size         */
+39           dfe = nrow(x)-ncol(x); print dfe;         /* error DF            */
+40           mse = sse/dfe;   print mse ;               /* MSE                 */
+41           cssy = ssq(y-sum(y)/n);  print cssy;                   /* corrected total SS  */
+42           rsquare = (cssy-sse)/cssy;  print  rsquare;     /* RSQUARE             */
+43           results = sse || dfe || mse || rsquare; print  results;
+44           print results[c={"SSE" "DFE" "MSE" "RSquare"}
+45                         L="Regression Results"];
+46
+47           stdb = sqrt(vecdiag(xpxi)*mse); print stdb; /* std of estimates    */
+48           t = beta/stdb;   print t;               /* parameter t tests   */
+49           prob = 1-probf(t#t,1,dfe);  print prob;    /* p-values            */
+50           paramest = beta || stdb || t || prob;
+51           print paramest[c={"Estimate" "StdErr" "t" "Pr>|t|"}
+52                          L="Parameter Estimates" f=Best6.];
+53           print y yhat resid;
+54         finish Regress;                   /* end module          */
+55
+56         run Regress; /* run module           */
+57
+58
+59         quit;
+NOTE: PROC IML 
+
+
+NOTE: PROC IML elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS plot written: ./ods_output/reg_diagnostics.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals.svg

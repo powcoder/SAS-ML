@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-04T17:12:41.954797Z",
+  "_captured_run_id": "r_3cf3cceb7ee54f15b5428a0834c30280",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: PROC COPY in=sashelp out=work",
+    "NOTE: Copying SASHELP.IRIS to WORK.IRIS (memtype=DATA)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
