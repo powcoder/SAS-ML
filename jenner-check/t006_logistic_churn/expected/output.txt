@@ -1,0 +1,104 @@
+                                                   The Jenner System                17:12 Friday, December 4, 2026     1
+
+                                                   The FREQ Procedure
+
+                                          Table of churn_ind by voiceplan_ind
+
+                                          churn_ind     voiceplan_ind
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |     12 |     14 |     26
+                                                   |  30.00 |  35.00 |  65.00
+                                                   |  46.15 |  53.85 |
+                                                   |  48.00 |  93.33 |
+                                          ---------+--------+--------+
+                                                 1 |     13 |      1 |     14
+                                                   |  32.50 |   2.50 |  35.00
+                                                   |  92.86 |   7.14 |
+                                                   |  52.00 |   6.67 |
+                                          ---------+--------+--------+
+                                          Total          25       15       40
+                                                      62.50    37.50   100.00
+
+
+                                                   The Jenner System                17:12 Friday, December 4, 2026     2
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.CHURN2     
+                                      Response Variable          churn_ind       
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                   Response Profile             
+                                         Probability modeled is churn_ind='1'   
+
+                                       Ordered Value  churn_ind  Total Frequency
+                                       -------------  ---------  ---------------
+                                                   1  1                       14
+                                                   2  0                       26
+
+                                                Class Level Information         
+
+                                                                Design Variables
+                                       Class          Value                     
+                                       -------------  --------  ----------------
+                                       voiceplan_ind  0                        0
+                                                      1                        1
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                53.796                    45.965
+                                  SC                 55.485                    49.343
+                                  -2 Log L           51.796                    41.965
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      9.8305         1      0.0017
+                                   Score                 8.4689         1      0.0036
+                                   Wald                  6.0028         1      0.0143
+
+                                               Type 3 Analysis of Effects             
+
+                                  Effect               DF  Wald Chi-Square  Pr > ChiSq
+                                  -------------  --------  ---------------  ----------
+                                  voiceplan_ind         1           6.0028      0.0143
+
+                                        Analysis of Maximum Likelihood Estimates                        
+
+                Parameter                      DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                -------------  --------  --------  --------  --------------  ---------------  ----------
+                Intercept                       1    0.0800          0.4003           0.0400      0.8415
+                voiceplan_ind  1                1   -2.7190          1.1098           6.0028      0.0143
+
+                                                  Odds Ratio Estimates                      
+
+                                                                  95% Wald Confidence Limits
+                            Effect                Point Estimate                            
+                            --------------------  --------------  ------------  ------------
+                            voiceplan_ind 1 vs 0           0.066         0.007         0.580
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      50.0  Somers' D     0.467
+                             Percent Discordant       3.3  Gamma         0.876
+                             Percent Tied            46.7  Tau-a         0.218
+                             Pairs                    364  c             0.734
+

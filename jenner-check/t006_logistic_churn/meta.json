@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_logistic_churn",
+  "source_file": "Session 09/Logistic_reg_student_v3.sas",
+  "source_blob_sha": "e085ab24cecd224699870a77440df6af59f47536",
+  "source_commit": "6288eaec37498f44f60ce28c7c1ace9df2f0c468",
+  "notes": "Logistic regression of churn on voice plan; PROC COPY of churn replaced by 40 inline sample rows"
+}

@@ -1,0 +1,415 @@
+                                                   The Jenner System                17:12 Friday, December 4, 2026     1
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  rating
+
+                                                        Moments
+
+                            N                          24    Sum Weights                 24
+                            Mean               52.2166667    Sum Observations        1253.2
+                            Std Deviation      6.61898893    Variance            43.8110145
+                            Skewness           0.26084533    Kurtosis            -0.4898579
+                            Uncorrected SS       66445.58    Corrected SS        1007.65333
+                            Coeff Variation    12.6760082    Std Error Mean      1.35109546
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     52.21667     Std Deviation            6.61899
+                                 Median   52.55000     Variance                43.81101
+                                 Mode     47.90000     Range                   25.60000
+                                                       Interquartile Range     10.60000
+
+     Note: The mode displayed is the smallest of 3 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  38.64765    Pr > |t|    <.0001
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.973963    Pr < W       0.7644
+                              Kolmogorov-Smirnov    D     0.117852    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.045309    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.277098    Pr > A-Sq   >0.2500
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       65.70
+                                                99%            65.70
+                                                95%            64.10
+                                                90%            59.50
+                                                75% Q3         57.70
+                                                50% Median     52.55
+                                                25% Q1         47.10
+                                                10%            44.40
+                                                5%             42.70
+                                                1%             40.10
+                                                0% Min         40.10
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                             40.1        12      59.0        16
+                                             42.7        10      59.0        20
+                                             44.4        21      59.5         9
+                                             46.5         7      64.1         2
+                                             46.6        24      65.7        13
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  sugars
+
+                                                        Moments
+
+                            N                          24    Sum Weights                 24
+                            Mean                        7    Sum Observations           168
+                            Std Deviation      4.25287626    Variance            18.0869565
+                            Skewness           0.07399353    Kurtosis            -0.5546521
+                            Uncorrected SS           1592    Corrected SS               416
+                            Coeff Variation    60.7553752    Std Error Mean      0.86811473
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     7.000000     Std Deviation            4.25288
+                                 Median   6.000000     Variance                18.08696
+                                 Mode     6.000000     Range                   15.00000
+                                                       Interquartile Range      5.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   8.06345    Pr > |t|    <.0001
+                                    Sign           M      10.5    Pr >= |M|   <.0001
+                                    Signed Rank    S     115.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.952912    Pr < W       0.3129
+                              Kolmogorov-Smirnov    D     0.134615    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.070705    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.423566    Pr > A-Sq   >0.2500
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        15.0
+                                                99%             15.0
+                                                95%             14.0
+                                                90%             12.0
+                                                75% Q3          10.5
+                                                50% Median       6.0
+                                                25% Q1           5.0
+                                                10%              0.0
+                                                5%               0.0
+                                                1%               0.0
+                                                0% Min           0.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        14        12         6
+                                                0        13        12        10
+                                                0         2        12        21
+                                                2        11        14        12
+                                                4        23        15         5
+
+
+                                                   The Jenner System                17:12 Friday, December 4, 2026     2
+
+                                                   The CORR Procedure
+
+                                             2  Variables:  rating   sugars
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     rating          24    52.21667     6.61899        1253    40.10000    65.70000
+                     sugars          24     7.00000     4.25288   168.00000     0.00000    15.00000
+
+
+                                              Covariance Matrix, DF = 23
+
+                                                         rating        sugars
+
+                                           rating   43.81101449  -22.92608696
+                                           sugars  -22.92608696   18.08695652
+
+
+                                        Pearson Correlation Coefficients, N = 24
+                                              Prob > |r| under H0: Rho=0
+
+                                                         rating        sugars
+
+                                           rating       1.00000      -0.81443
+                                                                       <.0001
+
+                                           sugars      -0.81443       1.00000
+                                                         <.0001
+
+                                                   The Jenner System                17:12 Friday, December 4, 2026     3
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: rating                                               
+
+                                         Number of Observations Read        24
+                                         Number of Observations Used        24
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   1   668.37810  668.37810     43.34    <.0001
+                          Error                  22   339.27523   15.42160                    
+                          Corrected Total        23  1007.65333                               
+
+                               Root MSE             3.92703    R-Square            0.6633
+                               Dependent Mean      52.21667    Adj R-Sq            0.6480
+                               Coeff Var            7.52065
+
+                                                  Parameter Estimates                       
+
+                           Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+                           ---------  --------  --------  --------------  --------  --------
+                           Intercept         1  61.08950         1.56814     38.96    <.0001
+                           sugars            1  -1.26755         0.19254     -6.58    <.0001
+
+                                                   Output Statistics                               
+
+                                                                                      DFBETAS
+                                                  Hat Diag       Cov                               
+                         Obs  Residual  RStudent         H     Ratio    DFFITS  Intercept    sugars
+                    --------  --------  --------  --------  --------  --------  ---------  --------
+                           1    3.1509    0.8143    0.0441    1.0789    0.1748     0.0518    0.0408
+                           2    3.0105    0.8302    0.1595    1.2240    0.3616     0.3616   -0.3108
+                           3    1.8833    0.4813    0.0417    1.1204    0.1004     0.0513   -0.0000
+                           4   -4.8518   -1.2872    0.0513    0.9938   -0.2993    -0.2493    0.1296
+                           5    5.8237    1.7262    0.1955    1.0463    0.8510    -0.4480    0.7549
+                           6    1.4211    0.3743    0.1018    1.2057    0.1260    -0.0420    0.0968
+                           7   -5.7167   -1.5319    0.0417    0.9266   -0.3194    -0.1633    0.0000
+                           8   -1.1842   -0.3020    0.0441    1.1382   -0.0648    -0.0452    0.0151
+                           9    4.7482    1.2577    0.0513    1.0004    0.2924     0.2436   -0.1266
+                          10   -3.1789   -0.8487    0.1018    1.1422   -0.2857     0.0952   -0.2195
+                          11   -5.0544   -1.3862    0.1018    1.0256   -0.4666    -0.4608    0.3585
+                          12   -3.2438   -0.8970    0.1595    1.2111   -0.3907     0.1865   -0.3358
+                          13    4.6105    1.3005    0.1595    1.1183    0.5664     0.5664   -0.4868
+                          14   -4.5895   -1.2941    0.1595    1.1199   -0.5637    -0.5637    0.4845
+                          15    5.4158    1.4450    0.0441    0.9498    0.3103     0.2165   -0.0725
+                          16    4.2482    1.1169    0.0513    1.0307    0.2597     0.2163   -0.1124
+                          17   -1.7816   -0.4573    0.0513    1.1341   -0.1063    -0.0094   -0.0460
+                          18    0.4158    0.1058    0.0441    1.1469    0.0227     0.0159   -0.0053
+                          19   -3.8842   -1.0122    0.0441    1.0438   -0.2173    -0.1517    0.0508
+                          20    5.5158    1.4744    0.0441    0.9428    0.3166     0.2209   -0.0739
+                          21   -1.4789   -0.3896    0.1018    1.2044   -0.1311     0.0437   -0.1008
+                          22   -0.2465   -0.0639    0.0801    1.1926   -0.0189     0.0043   -0.0131
+                          23   -3.2193   -0.8414    0.0633    1.0965   -0.2187    -0.2006    0.1279
+                          24   -1.8140   -0.4687    0.0633    1.1475   -0.1219     0.0107   -0.0712
+
+
+                                                   The Jenner System                17:12 Friday, December 4, 2026     4
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  Lev  (Leverage)
+
+                                                        Moments
+
+                            N                          24    Sum Weights                 24
+                            Mean               0.08333333    Sum Observations             2
+                            Std Deviation      0.04879618    Variance            0.00238107
+                            Skewness           1.03912239    Kurtosis            -0.2683295
+                            Uncorrected SS     0.22143121    Corrected SS        0.05476455
+                            Coeff Variation    58.5554166    Std Error Mean      0.00996048
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.083333     Std Deviation            0.04880
+                                 Median   0.057292     Variance                 0.00238
+                                 Mode     0.044071     Range                    0.15385
+                                                       Interquartile Range      0.05769
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  8.366398    Pr > |t|    <.0001
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level        Quantile
+                                                ----------  ---------
+                                                100% Max    0.1955128
+                                                99%         0.1955128
+                                                95%         0.1594551
+                                                90%         0.1594551
+                                                75% Q3      0.1017628
+                                                50% Median  0.0572917
+                                                25% Q1      0.0440705
+                                                10%         0.0440705
+                                                5%          0.0416667
+                                                1%          0.0416667
+                                                0% Min      0.0416667
+
+                                                 Extreme Observations          
+
+                                              Lowest              Highest
+                                            Value       Obs     Value       Obs
+                                        ---------  --------  --------  --------
+                                        0.0416667         7  0.159455        12
+                                        0.0416667         3  0.159455         2
+                                        0.0440705         1  0.159455        13
+                                        0.0440705        20  0.159455        14
+                                        0.0440705        19  0.195513         5
+
+
+                                                The UNIVARIATE Procedure
+                                          Variable:  Cereal_cookd  (Cook's D)
+
+                                                        Moments
+
+                            N                          24    Sum Weights                 24
+                            Mean               0.05387211    Sum Observations    1.29293071
+                            Std Deviation      0.07362203    Variance             0.0054202
+                            Skewness           2.69557603    Kurtosis            8.60803677
+                            Uncorrected SS     0.19431758    Corrected SS        0.12466467
+                            Coeff Variation     136.66074    Std Error Mean      0.01502803
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.053872     Std Deviation            0.07362
+                                 Median   0.037332     Variance                 0.00542
+                                 Mode           .      Range                    0.33200
+                                                       Interquartile Range      0.04922
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.584775    Pr > |t|    0.0016
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level          Quantile
+                                                ----------  -----------
+                                                100% Max    0.332183595
+                                                99%         0.332183595
+                                                95%         0.155543785
+                                                90%         0.154130493
+                                                75% Q3      0.057194590
+                                                50% Median  0.037331664
+                                                25% Q1      0.007977707
+                                                10%         0.002192794
+                                                5%          0.000270318
+                                                1%          0.000186515
+                                                0% Min      0.000186515
+
+                                                  Extreme Observations           
+
+                                              Lowest                Highest
+                                             Value       Obs      Value       Obs
+                                       -----------  --------  ---------  --------
+                                       0.000186515        22  0.0769969        12
+                                       0.000270318        18  0.1044691        11
+                                       0.002192794         8  0.1541305        14
+                                       0.005217356         3  0.1555438        13
+                                       0.005863241        17  0.3321836         5
+
+
+                                                The UNIVARIATE Procedure
+                                           Variable:  cereal_dffits  (DFFITS)
+
+                                                        Moments
+
+                            N                          24    Sum Weights                 24
+                            Mean               0.00739539    Sum Observations    0.17748931
+                            Std Deviation      0.34167841    Variance            0.11674413
+                            Skewness           0.53377402    Kurtosis            0.14711405
+                            Uncorrected SS     2.68642771    Corrected SS         2.6851151
+                            Coeff Variation    4620.15533    Std Error Mean      0.06974481
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      0.00740     Std Deviation            0.34168
+                                 Median   -0.04186     Variance                 0.11674
+                                 Mode           .      Range                    1.41463
+                                                       Interquartile Range      0.52823
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  0.106035    Pr > |t|    0.9165
+                                    Sign           M        -1    Pr >= |M|   0.8388
+                                    Signed Rank    S        -3    Pr >= |S|   0.9338
+
+                                                Quantiles (Definition 5)
+
+                                                Level         Quantile
+                                                ----------  ----------
+                                                100% Max     0.8509708
+                                                99%          0.8509708
+                                                95%          0.5664486
+                                                90%          0.3616123
+                                                75% Q3       0.2760349
+                                                50% Median  -0.0418567
+                                                25% Q1      -0.2521905
+                                                10%         -0.3906734
+                                                5%          -0.4665726
+                                                1%          -0.5636631
+                                                0% Min      -0.5636631
+
+                                                 Extreme Observations          
+
+                                              Lowest              Highest
+                                            Value       Obs     Value       Obs
+                                        ---------  --------  --------  --------
+                                        -0.563663        14  0.310261        15
+                                        -0.466573        11  0.316577        20
+                                        -0.390673        12  0.361612         2
+                                        -0.319416         7  0.566449        13
+                                        -0.299275         4  0.850971         5
+

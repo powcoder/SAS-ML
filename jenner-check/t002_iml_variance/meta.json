@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_iml_variance",
+  "source_file": "SAS Program/SAS_IML_VAR.sas",
+  "source_blob_sha": "730c74d5f924a0cbc763a2db593896cf54190172",
+  "source_commit": "6288eaec37498f44f60ce28c7c1ace9df2f0c468",
+  "notes": "PROC IML variance of a discrete distribution; script unmodified"
+}
